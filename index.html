@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">RiAZ AHAMED</div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="home">
+        <div>
+            <h1>Hi, I'm RIAZ AHAMED</h1>
+            <h3>CSE Student & Aspiring Developer</h3>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2 class="title">About Me</h2>
+        <div class="about-grid">
+            <img src="c:\Users\hp\Pictures\Screenshots\RIAZ AHAMED A_CSE.JPG" alt="Riaz Ahamed">
+            <div>
+                <h3>Computer Science Student from Chennai</h3>
+                <p>Currently pursuing B.E. in Computer Science. Passionate about web development, C++, Python GUIs with CustomTkinter, Android apps, and ML basics with TensorFlow. Built multi-page sites like Indian Foods website using HTML/CSS/Grid/Flexbox. Preparing for interviews with DSA practice.</p>
+                <a href="#" class="btn">Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2 class="title">Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fab fa-html5 skill-icon"></i>
+                <h4>HTML & CSS</h4>
+                <p>Responsive sites, Grid/Flexbox, multi-page projects</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-js-square skill-icon"></i>
+                <h4>JavaScript</h4>
+                <p>Interactive features, ToDo apps</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-cuttlefish skill-icon"></i>
+                <h4>C++</h4>
+                <p>OOP, DSA, algorithms</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-python skill-icon"></i>
+                <h4>Python</h4>
+                <p>GUIs (CustomTkinter), ML (TensorFlow)</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-android skill-icon"></i>
+                <h4>Android</h4>
+                <p>Apps with Android Studio</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="title">Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h4>Indian Foods Website</h4>
+                <p>Multi-page responsive site (Home, North/South, About, Contact) with nav, CSS Grid/Flex, gradients.</p>
+                <a href="#">View Demo</a>
+            </div>
+            <div class="project-card">
+                <h4>ToDo List App</h4>
+                <p>JS-based app with add/complete tasks, Enter key support, local storage.</p>
+                <a href="#">View Code</a>
+            </div>
+            <div class="project-card">
+                <h4>Python GUI Apps</h4>
+                <p>CustomTkinter projects for desktop apps.</p>
+                <a href="#">GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="title">Get In Touch</h2>
+        <div class="contact-grid">
+            <div>
+                <h3>Thiruvallur, Tamil Nadu</h3>
+                <p>Let's connect for projects, interviews, or coding collabs!</p>
+                <p><i class="fas fa-envelope"></i> riazahamed@example.com</p>
+                <p><i class="fab fa-github"></i> github.com/riazahamedcs</p>
+                <p><i class="fab fa-linkedin"></i> linkedin.com/in/riazahamedcs</p>
+            </div>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Subject">
+                <textarea rows="5" placeholder="Message"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Riaz Ahamed. Built with HTML, CSS & JS. [cite:7][cite:11][cite:13]</p>
+    </footer>
+
+    <script>
+        // Navbar sticky & mobile menu
+        window.addEventListener('scroll', () => {
+            document.getElementById('navbar').classList.toggle('sticky', window.scrollY > 20);
+        });
+        document.getElementById('menu-toggle').addEventListener('click', () => {
+            document.getElementById('nav-menu').classList.toggle('active');
+        });
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
